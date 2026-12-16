@@ -26,39 +26,55 @@ main{max-width:1320px;margin:auto;padding:24px 26px 60px}.hero{min-height:255px;
 .mathNotice{border:1px solid #ead49c;background:#fff8e6;color:#70551c;border-radius:12px;padding:11px 13px;margin-top:14px;font-size:12px}.mathNotice a{color:#70551c}.mathTag{background:#f9e9b9;color:#765c1e}.numericInput{display:block;max-width:400px;width:100%;padding:14px 15px;font-size:20px;text-align:center;direction:ltr;border:2px solid var(--line);border-radius:14px;background:#fffdf8;color:var(--ink)}.numericInput:focus{outline:2px solid #cf8d73}.mathTools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.mathTool{border:1px solid var(--line);border-radius:15px;background:#f9ead7;padding:15px;text-align:right;display:flex;flex-direction:column;gap:6px;min-height:132px}.mathTool:nth-child(2){background:#e4eedf}.mathTool:nth-child(3){background:#f6e1de}.mathTool strong{font-size:16px}.mathTool span{font-size:31px}.mathTool small{color:var(--muted);font-size:12px}.mathTool.selected{border:2px solid var(--brand)}.mathViz{border:1px solid var(--line);border-radius:17px;padding:17px;margin-top:14px;background:#fff}.mathViz h3{margin:0 0 5px}.mathViz p{font-size:13px}.placeBoard{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;direction:ltr;margin:12px 0}.placeTile{border:1px solid #e6d5bc;border-radius:10px;padding:9px 4px;background:#fbf1df;display:grid;place-items:center;text-align:center;gap:4px;min-height:83px;direction:rtl}.placeTile b{font-size:24px;color:var(--brandDark)}.placeTile small{font-size:10px}.placeTile strong{font-size:11px;white-space:nowrap}.placeTile.selected{border:2px solid var(--brand);background:#fae5dc}.mathOutput{background:#f9f3eb;border-radius:12px;padding:12px 13px;font-size:14px;margin-top:12px}.rangeLine{display:flex;align-items:center;gap:8px;margin:9px 0;font-size:13px}.rangeLine input{flex:1;accent-color:var(--brand);min-width:80px}.arrayViz{display:grid;gap:5px;justify-content:center;margin:15px auto;max-width:430px;direction:ltr}.arrayDot{width:100%;aspect-ratio:1;background:#cd7867;border-radius:6px;min-width:11px}.arrayDot:nth-of-type(2n){background:#da9c83}.mathEq{direction:ltr;font-size:25px;font-weight:bold;text-align:center;color:var(--brandDark);margin:10px}.mathBarChart{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;height:190px;border-bottom:2px solid #cbbba9;margin:14px 0 8px;padding:12px 2px 0}.mathBar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px}.mathBarValue{font-size:13px;color:#543b30;font-weight:bold}.mathBarFill{border-radius:10px 10px 0 0;width:66%;background:var(--bar);min-height:4px}.mathBarLabel{font-size:12px;font-weight:bold}.mathLabResult{min-height:43px;margin:12px 0;padding:12px;background:#f9f3eb;border-radius:12px;color:#644e42}.mathLabResult.success{background:#e5f1e3;color:#315c36}.mathLabResult.error{background:#fae6e2;color:#903f35}
 @media(max-width:650px){.mathTools{gap:7px}.mathTool{padding:9px;min-height:112px}.mathTool strong{font-size:12px}.mathTool small{font-size:10px}.mathTool span{font-size:24px}.mathViz{padding:11px}.placeBoard{gap:3px}.placeTile{padding:6px 1px;min-height:75px}.placeTile strong{font-size:8px}.placeTile small{font-size:8px;white-space:nowrap}.placeTile b{font-size:19px}.mathEq{font-size:21px}.arrayViz{gap:3px}.arrayDot{border-radius:4px}.mathBarChart{height:160px}.mathBarLabel{font-size:10px}}
 
-/* Note's original mascot illustrations; the images themselves are unmodified. */
-.hero.mascotHero{min-height:0}
-.heroVisual.mascotHero{width:265px;height:300px;align-self:center;flex-shrink:0}
-.mascotHeroCard{width:219px;height:300px;display:grid;place-items:center;border-radius:26px;background:#fff;box-shadow:0 12px 30px #63433218;overflow:hidden;border:3px solid #fff}
-.mascotHeroCard img{display:block;width:100%;height:100%;object-fit:contain}
-.mascotGuide,.questionWithMascot{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+/* The original mascot art blends directly into the Note palette, always shown in full. */
+.hero{min-height:352px;gap:24px;padding:28px 42px;background:radial-gradient(ellipse at 24% 48%,#fffdf9 0%,#fcf2e4 30%,#f1dfbf 70%,#f9e5df 100%);isolation:isolate}
+.heroText{max-width:660px;min-width:0}
+.heroVisual.mascotHero{width:clamp(250px,36%,410px);height:350px;align-self:center;flex-shrink:0;z-index:auto}
+.mascotScene{position:relative;width:100%;height:100%;display:grid;place-items:center}
+.mascotScene::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:linear-gradient(140deg,#f5d8bc66,#fef7edaa);border:1px solid #e7bc9c55;top:5%;left:11%;box-shadow:0 0 0 15px #fff5,0 0 0 36px #fff3}
+.mascotScene::after{content:"";position:absolute;width:56%;height:18px;bottom:1%;left:22%;border-radius:50%;background:#b87c5c22;filter:blur(7px)}
+.mascotScene img,.mascotAvatar,.mascotQuestion,.mascotFeedbackImage,.mascotLab,.mascotResult{display:block;object-fit:contain;object-position:center;mix-blend-mode:multiply;background:transparent;border:0;border-radius:0;flex-shrink:0}
+.mascotScene img{position:relative;width:100%;height:100%;max-height:350px;z-index:1}
+.mascotGuide,.questionWithMascot{display:flex;align-items:center;gap:16px;margin-bottom:14px}
 .mascotGuide>div,.questionWithMascot>.qTitle{flex:1;min-width:0}
 .mascotGuide h3,.mascotGuide p,.questionWithMascot .qTitle{margin:0}
-.mascotAvatar,.mascotQuestion,.mascotFeedbackImage,.mascotLab{display:block;flex-shrink:0;background:#fff;object-fit:cover;object-position:center 9%;border-radius:13px}
-.mascotAvatar{width:78px;height:98px}
-.mascotQuestion{width:72px;height:86px}
-.mascotFeedback{display:flow-root;min-height:94px}
-.mascotFeedbackImage{float:left;width:72px;height:84px;margin-right:12px;margin-bottom:2px}
-.mascotResult{display:block;width:160px;height:210px;object-fit:contain;background:#fff;border-radius:18px;margin:0 auto 10px}
-.labMascotArea{display:flex;align-items:center;gap:10px}
-.mascotLab{width:100px;height:125px;object-fit:contain}
-.scratchReaction{display:flex;align-items:center;gap:12px}
-.scratchReaction[hidden]{display:none}
-@media(max-width:900px){.heroVisual.mascotHero{width:215px;height:260px}.mascotHeroCard{width:174px;height:252px}}
-@media(max-width:650px){
-.heroVisual.mascotHero{width:112px;height:174px}.mascotHeroCard{width:112px;height:168px;border-radius:17px;border-width:2px}
-.heroText{min-width:0}.mascotGuide,.questionWithMascot{gap:9px}.mascotAvatar{width:59px;height:73px}.mascotQuestion{width:55px;height:69px}
-.mascotFeedbackImage{width:58px;height:73px;margin-right:8px}.mascotFeedback{min-height:85px}.mascotResult{width:125px;height:175px}
-.labMascotArea{flex-direction:column;gap:5px;align-items:center}.mascotLab{width:68px;height:94px}
+.mascotAvatar{width:102px;height:153px}
+.mascotQuestion{width:91px;height:137px}
+.mascotFeedback{display:flow-root;min-height:142px;isolation:isolate}
+.mascotFeedbackImage{float:left;width:96px;height:144px;margin-right:13px;margin-bottom:0}
+.mascotResult{width:180px;height:270px;margin:0 auto 12px}
+.labMascotArea{display:flex;align-items:center;gap:14px}
+.mascotLab{width:110px;height:165px}
+@media(max-width:900px){
+.hero{min-height:310px;padding:24px 30px;gap:14px}
+.heroVisual.mascotHero{width:clamp(200px,35%,300px);height:295px}
+.mascotScene img{max-height:295px}
 }
-@media(max-width:360px){.heroVisual.mascotHero{width:92px;height:145px}.mascotHeroCard{width:92px;height:138px}.hero h1{font-size:24px}}
+@media(max-width:650px){
+.hero{min-height:244px;gap:7px;padding:18px 16px}
+.heroVisual.mascotHero{width:38%;min-width:106px;height:220px}
+.mascotScene img{max-height:220px}
+.mascotScene::before{width:98%;left:1%;top:19%;box-shadow:0 0 0 7px #fff5,0 0 0 14px #fff3}
+.hero h1{font-size:clamp(22px,5.4vw,29px);line-height:1.4}
+.hero p{line-height:1.6}
+.mascotGuide,.questionWithMascot{gap:9px}
+.mascotAvatar{width:74px;height:111px}
+.mascotQuestion{width:66px;height:99px}
+.mascotFeedbackImage{width:74px;height:111px;margin-right:8px}
+.mascotFeedback{min-height:113px}
+.mascotResult{width:140px;height:210px}
+.labMascotArea{flex-direction:column;gap:3px;align-items:center}
+.mascotLab{width:78px;height:117px}
+}
+@media(max-width:360px){.heroVisual.mascotHero{width:35%;min-width:92px;height:172px}.mascotScene img{max-height:172px}.hero h1{font-size:22px}}
+@media(prefers-reduced-motion:no-preference){.mascotScene img{animation:noteArrive .55s ease-out both}@keyframes noteArrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}}
 
 </style>
 </head>
 <body>
 <header><nav class="nav"><a class="brand" href="#home"><span class="brandMark headerMark" role="img" aria-label="شعار نوت"></span><span class="brandText">نوت التعليمية</span></a><div class="navlinks"><a href="#home">الرئيسية</a><a href="#curriculum">المناهج</a><a href="#lab">المختبر</a></div><span class="progressPill" id="headerProgress">⭐ تقدمي 0 / 12</span></nav></header>
 <main id="home">
-<div class="hero"><div class="heroText"><div class="eyebrow">نوت التعليمية · العام الدراسي 1448هـ</div><h1>رحلة تعلّم<br>مليئة بالاكتشاف!</h1><p>استكشف دروسك، العب، واختبر معلوماتك بطريقة ممتعة.</p><button class="btn" id="begin">ابدأ رحلتك ←</button></div><div class="heroVisual mascotHero"><div class="mascotHeroCard"><img id="heroMascot" alt="شخصية نوت ترحب بك" decoding="async"></div></div></div>
+<div class="hero"><div class="heroText"><div class="eyebrow">نوت التعليمية · العام الدراسي 1448هـ</div><h1>رحلة تعلّم<br>مليئة بالاكتشاف!</h1><p>استكشف دروسك، العب، واختبر معلوماتك بطريقة ممتعة.</p><button class="btn" id="begin">ابدأ رحلتك ←</button></div><div class="heroVisual mascotHero"><div class="mascotScene"><img id="heroMascot" alt="شخصية نوت ترحب بك" decoding="async"></div></div></div>
 <section class="section" id="curriculum"><h2 class="sectionTitle">المناهج الدراسية</h2><p class="sub">اختر المرحلة والصف والفصل والمادة للبدء.</p>
 <div class="browser">
 <aside class="panel filterPanel"><h2>اختيار المقرر</h2><div class="stageButtons"><button class="stage" data-stage="primary"><span>🎒</span>الابتدائية</button><button class="stage" data-stage="middle"><span>🎓</span>المتوسطة</button></div><label for="grade">الصف الدراسي</label><select id="grade"></select><label for="term">الفصل الدراسي</label><select id="term"><option value="1">الفصل الأول</option><option value="2">الفصل الثاني</option></select><label>المادة</label><div class="subjects" id="subjects"></div><div class="note">المتاح حاليًا للفصل الأول: العلوم والرياضيات – الرابع الابتدائي. الرياضيات إصدار أولي وفق الفهرس؛ بقية المقررات قيد الإعداد.</div></aside>
